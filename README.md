@@ -1,6 +1,6 @@
 # Drivecraft Demo
 
-Windows demo of **Drivecraft**, multiplayer vehicles and traffic for Unreal Engine 5.6 to 5.8: a car, a truck with its
+Windows demo of **Drivecraft**, multiplayer vehicles and traffic for Unreal Engine 5.6 to 5.9: a car, a truck with its
 semi-trailer and a motorbike that a player drives without waiting for the server, and traffic with junctions, traffic
 lights and lane changes. The demo is the plugin's own example town, packaged as a Shipping build with UE 5.8.
 
